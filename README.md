@@ -4,5 +4,5 @@
 
 <h2 align='left'></h2>
 <p align="center">
-        <img src="https://raw.githubusercontent.com/leonardobassostefanello/leonardobassostefanello/main/svg/Final.svg" alt="Github Stats" />
+        <img src="https://raw.githubusercontent.com/leonardobassostefanello/leonardobassostefanello/main/waves.svg"/>
 </p>
